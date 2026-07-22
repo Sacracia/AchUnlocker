@@ -8,13 +8,13 @@
 
 ### Usage
 
-* **DO NOT USE THIS TOOL IN GAMES WITH ACTIVE ANTI-CHEAT SYSTEMS!**
+**DO NOT USE THIS TOOL IN GAMES WITH ACTIVE ANTI-CHEAT SYSTEMS!**
 
-* **Basic Setup:** Place the `winmm.dll` file in the same directory as the game executable. The file must be placed next to the actual game application (`.exe`), not the game launcher.
+* [Download latest release](https://github.com/Sacracia/AchUnlocker/releases/latest)
+
+* Place the `winmm.dll` file in the same directory as the game executable. The file must be placed next to the actual game application (`.exe`), not the game launcher.
   
-* If the game folder contains multiple `.exe` files, create a `config.ini` file in the same directory and explicitly specify which process the tool should hook into.
-
-**Example `config.ini`:**
+* If the game folder contains multiple `.exe` files (like Unity games), create a `config.ini` file in the same directory and explicitly specify which process the tool should hook into. Example `config.ini`:
 ```ini
 [Settings]
 Process=TaskBarHero.exe
